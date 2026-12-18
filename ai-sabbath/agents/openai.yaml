@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI Sabbath"
+  short_description: "Prepare a break and reconcile changes on return"
+  default_prompt: "Use $ai-sabbath prepare for this repository. Draft a private handoff in chat and flag unresolved risks."
+policy:
+  allow_implicit_invocation: false
