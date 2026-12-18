@@ -62,7 +62,7 @@ The helper reports metadata and changed fields. It saves no source text, file na
 
 AI Sabbath cannot see every session, enforce a break, supervise jobs, or guarantee recovery. A handoff cannot restore lost work. The skill never automatically commits, pushes, deploys, schedules work or enables a lock.
 
-The other AI Detox Toolkit projects are optional. **Quota Guard** supplies quota guidance and checkpoints. **Productive Burn** prioritizes bounded tasks before a break. **Hard Lock** can gate wrapped CLI launches after separate confirmation.
+The other AI Detox Toolkit projects are optional. [Quota Guard](https://github.com/JohnYezub/quota-guard) supplies quota guidance and checkpoints. [Productive Burn](https://github.com/JohnYezub/productive-burn) prioritizes bounded tasks before a break. [Hard Lock](https://github.com/JohnYezub/hard-lock) can gate wrapped CLI launches after separate confirmation.
 
 ## Verification
 
