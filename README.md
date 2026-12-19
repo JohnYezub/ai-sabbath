@@ -1,5 +1,7 @@
 # AI Sabbath
 
+![AI Sabbath banner](assets/banner.png)
+
 Leave a clear record before a break from AI-assisted work. On return, check what changed before continuing. Start in Codex and resume in Claude Code, or use either client throughout.
 
 **Prepare** captures unfinished work, validation evidence, active jobs and a first safe action per project. **Resume** compares the handoff with current state and flags stale assumptions. Both run only on explicit request. Neither runs on a timer.
